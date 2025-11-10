@@ -28,12 +28,10 @@ public abstract class Midia {
 
     public void curtir() {
         likes++;
-        System.out.println("Voce curtiu: " + titulo);
     }
 
     public void descurtir() {
         if (likes > 0) likes--;
-        System.out.println("Voce removeu o like de: " + titulo);
     }
 
     public String getDuracao(){

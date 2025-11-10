@@ -1,4 +1,35 @@
-package PACKAGE_NAME;
+public class Video extends Midia {
+    private String canal;
+    private String resolucao;
 
-public class Video {
+    public Video(String titulo, String canal, String resolucao, int hora, int minuto, int segundo) {
+        super(titulo, hora, minuto, segundo);
+        this.canal = canal;
+        this.resolucao = resolucao;
+    }
+
+    public String getCanal() {
+        return canal;
+    }
+
+    public String getResolucao() {
+        return resolucao;
+    }
+
+    public void mudarResolucao(String novaResolucao) {
+        this.resolucao = novaResolucao;
+        System.out.println("Resolução alterada para: " + novaResolucao);
+    }
+
+    @Override
+    public String toString() {
+        return "Vídeo{" +
+                "título='" + getTitulo() + '\'' +
+                ", canal='" + canal + '\'' +
+                ", resolução='" + resolucao + '\'' +
+                ", duração=" + getDuracao() +
+                ", likes=" + getLikes() +
+                ", reproduções=" + getReproducoes() +
+                '}';
+    }
 }

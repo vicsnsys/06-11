@@ -37,8 +37,8 @@ public class Main {
         ep1.curtir();
         ep2.reproduzir();
 
-        podcast.adicionarEpisodio(ep1);
         podcast.adicionarEpisodio(ep2);
+        podcast.adicionarEpisodio(ep1);
         podcast.adicionarEpisodio(ep3);
 
         ep2.curtir();

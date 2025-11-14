@@ -14,17 +14,18 @@ public class Video extends Midia {
         this.resolucao = resolucao;
     }
 
+
+    public void mudarResolucao(String novaResolucao) {
+        this.resolucao = novaResolucao;
+        System.out.println("Resolução alterada para: " + novaResolucao);
+    }
+
     public String getCanal() {
         return canal;
     }
 
     public String getResolucao() {
         return resolucao;
-    }
-
-    public void mudarResolucao(String novaResolucao) {
-        this.resolucao = novaResolucao;
-        System.out.println("Resolução alterada para: " + novaResolucao);
     }
 
     @Override

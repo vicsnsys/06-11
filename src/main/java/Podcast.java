@@ -1,15 +1,11 @@
 import java.util.ArrayList;
 
 public class Podcast{
-    private String titulo;
+    private String nomeDoPodcast;
     private ArrayList<Episodio> episodios = new ArrayList<>();
 
-    public void setTitulo(String titulo) {
-        this.titulo = titulo;
-    }
-
-    public Podcast(String titulo){
-        this.titulo = titulo;
+    public Podcast(String nomeDoPodcast){
+        this.nomeDoPodcast = nomeDoPodcast;
     }
 
     public void adicionarEpisodio(Episodio episodio){
@@ -28,7 +24,11 @@ public class Podcast{
         }
     }
 
+    public void setTitulo(String nomeDoPodcast) {
+        this.nomeDoPodcast = nomeDoPodcast;
+    }
+
     public String getTitulo() {
-        return titulo;
+        return nomeDoPodcast;
     }
 }

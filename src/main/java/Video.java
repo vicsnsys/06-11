@@ -8,6 +8,12 @@ public class Video extends Midia {
         this.resolucao = resolucao;
     }
 
+    public Video(String titulo, String canal, String resolucao, int minuto, int segundo) {
+        super(titulo, minuto, segundo);
+        this.canal = canal;
+        this.resolucao = resolucao;
+    }
+
     public String getCanal() {
         return canal;
     }

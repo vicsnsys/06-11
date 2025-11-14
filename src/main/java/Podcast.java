@@ -20,10 +20,11 @@ public class Podcast{
         int episodio = 1;
         for(Episodio ep : episodios){
             System.out.println("Episodio: " + episodio++);
-            System.out.println(ep.getTitulo());
-            System.out.println(ep.getDuracao());
-            System.out.println(ep.getLikes());
-            System.out.println(ep.getReproducoes());
+            System.out.println("Titulo: " + ep.getTitulo());
+            System.out.println("Duracao: " + ep.getDuracao());
+            System.out.println("Likes: " + ep.getLikes());
+            System.out.println("Reproducoes: " + ep.getReproducoes());
+            System.out.println("-=-=-=-=-=-=-=-=-=-=-");
         }
     }
 

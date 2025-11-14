@@ -3,7 +3,7 @@ public class Musica extends Midia {
     private String autor;
 
     public Musica(String titulo, String autor, String generoMusical, int minutoDuracao, int segundoDuracao) {
-        super(titulo, minutoDuracao, segundoDuracao); // chamada correta
+        super(titulo, minutoDuracao, segundoDuracao);
         this.autor = autor;
         this.generoMusical = generoMusical;
     }

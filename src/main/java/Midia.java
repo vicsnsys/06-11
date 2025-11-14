@@ -2,9 +2,9 @@ import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 
 public abstract class Midia {
-    protected String titulo;
-    protected int reproducoes;
-    protected int likes;
+    private String titulo;
+    private int reproducoes;
+    private int likes;
     private LocalTime duracao;
 
     public Midia(String titulo, int horaDuracao, int minutoDuracao, int segundoDuracao) {
